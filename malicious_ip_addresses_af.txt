@@ -1,6 +1,6 @@
 # Aggregated malicious IPv4 blocklist
-# Generated: 2026-12-06T17:05:48.564Z
-# Segment: af (6/6) | Entries in this file: 0 | Total in full list: 108053
+# Generated: 2026-12-06T23:05:48.258Z
+# Segment: af (6/6) | Entries in this file: 0 | Total in full list: 108307
 # Max entries per segment: 30000
 # Update frequency: every 6 hours
 #
@@ -9,7 +9,7 @@
 #     1 valid, 1 new after dedup | OK
 #     https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.txt
 #   - Laurent Minne (duggytuxy) - Data-Shield IPv4 Blocklist | GPL-3.0
-#     107703 valid, 107703 new after dedup | OK
+#     107957 valid, 107957 new after dedup | OK
 #     https://raw.githubusercontent.com/duggytuxy/Data-Shield_IPv4_Blocklist/main/prod_data-shield_ipv4_blocklist.txt
 #   - Laurent Minne (duggytuxy) - Data-Shield IPv4 Blocklist | GPL-3.0
 #     0 valid, 0 new after dedup | ECHEC (0 entree valide)
