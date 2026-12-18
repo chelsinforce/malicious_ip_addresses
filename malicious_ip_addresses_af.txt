@@ -1,6 +1,6 @@
 # Aggregated malicious IPv4 blocklist
-# Generated: 2026-12-18T11:05:48.263Z
-# Segment: af (6/6) | Entries in this file: 0 | Total in full list: 108285
+# Generated: 2026-12-18T17:05:48.107Z
+# Segment: af (6/6) | Entries in this file: 0 | Total in full list: 108297
 # Max entries per segment: 30000
 # Update frequency: every 6 hours
 #
@@ -15,7 +15,7 @@
 #     0 valid, 0 new after dedup | ECHEC (0 entree valide)
 #     https://raw.githubusercontent.com/duggytuxy/Data-Shield_IPv4_Blocklist/main/prod_critical_data-shield_ipv4_blocklist.txt
 #   - Binary Defense Systems | Public use only, resale prohibited
-#     1892 valid, 791 new after dedup | OK
+#     1892 valid, 803 new after dedup | OK
 #     https://www.binarydefense.com/banlist.txt
 #
 # Reserved, private and CGNAT ranges are excluded.
